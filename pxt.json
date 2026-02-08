@@ -1,5 +1,5 @@
 {
-    "name": "HC-SR04 V1 - Copy",
+    "name": "HC-SR04 V1 - Servo",
     "description": "",
     "dependencies": {
         "core": "*",
